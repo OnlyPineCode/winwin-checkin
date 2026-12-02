@@ -1,27 +1,27 @@
 {
  "app": "weibo-panel",
  "version": 1,
- "exportedAt": "2026/9/29 04:16:53",
+ "exportedAt": "2026/12/3 00:49:39",
  "config": {
   "tasks": {
    "post": {
     "name": "超话发帖",
-    "count": true,
     "group": "core",
+    "count": true,
     "brief": true
    },
    "like": {
     "name": "超like",
-    "count": false,
     "group": "core",
+    "count": false,
     "brief": false
    },
    "purify": {
     "name": "净化",
+    "group": "core",
     "count": false,
     "fixed": 4,
     "days": true,
-    "group": "core",
     "brief": true
    },
    "build": {
@@ -32,20 +32,20 @@
    },
    "big": {
     "name": "大屏",
-    "count": true,
     "group": "core",
+    "count": true,
     "brief": true
    },
    "repost": {
     "name": "轮博",
-    "count": true,
     "group": "core",
+    "count": true,
     "brief": true
    },
    "reply": {
     "name": "增评",
-    "count": true,
     "group": "core",
+    "count": true,
     "brief": true
    },
    "sign": {
@@ -55,15 +55,15 @@
     "brief": false
    },
    "yanyi": {
-    "name": "寻艺 + 艾漫签到",
-    "count": false,
+    "name": "寻艺/艾漫",
     "group": "daily",
-    "brief": false
+    "count": false,
+    "brief": true
    },
    "point": {
-    "name": "积分赠送",
-    "count": true,
+    "name": "积分",
     "group": "daily",
+    "count": true,
     "brief": true
    },
    "careSign": {
@@ -74,20 +74,20 @@
    },
    "careTalk": {
     "name": "每日一善互动 10 条",
-    "count": false,
     "group": "care",
+    "count": false,
     "brief": false
    },
    "carePost": {
     "name": "发白贴 3 条",
-    "count": false,
     "group": "care",
+    "count": false,
     "brief": false
    },
    "panda": {
     "name": "养熊猫喂两次",
-    "count": false,
     "group": "care",
+    "count": false,
     "brief": false
    },
    "morning": {
@@ -98,9 +98,64 @@
    },
    "night": {
     "name": "每日晚安",
-    "count": false,
     "group": "care",
+    "count": false,
     "brief": false
+   },
+   "t1790796686620": {
+    "name": "铁粉打卡",
+    "group": "daily",
+    "count": false,
+    "brief": false
+   },
+   "t1793897878361": {
+    "name": "百度贴吧盖楼",
+    "group": "daily",
+    "count": true,
+    "brief": true
+   },
+   "t1793982709268": {
+    "name": "酷云投票",
+    "group": "daily",
+    "count": false,
+    "days": true,
+    "brief": true
+   },
+   "t1793982734079": {
+    "name": "百度送花",
+    "group": "daily",
+    "count": false,
+    "brief": true
+   },
+   "t1793982781171": {
+    "name": "豆瓣盖楼",
+    "group": "daily",
+    "count": true,
+    "brief": true
+   },
+   "t1793982856120": {
+    "name": "抖音角色榜",
+    "group": "daily",
+    "count": true,
+    "brief": true
+   },
+   "t1794030934924": {
+    "name": "🥭渔乐圈/角色墙",
+    "group": "daily",
+    "count": false,
+    "brief": true
+   },
+   "t1794334653330": {
+    "name": "煮娱双签",
+    "group": "daily",
+    "count": false,
+    "brief": true
+   },
+   "t1794769101601": {
+    "name": "影响力演员",
+    "group": "daily",
+    "count": false,
+    "brief": true
    }
   },
   "accounts": [
@@ -112,7 +167,6 @@
      "post",
      "like",
      "build",
-     "big",
      "sign",
      "yanyi",
      "point",
@@ -121,14 +175,23 @@
      "carePost",
      "panda",
      "morning",
-     "night"
+     "night",
+     "t1790796686620",
+     "t1793897878361",
+     "t1793982709268",
+     "t1793982734079",
+     "t1793982781171",
+     "t1793982856120",
+     "t1794030934924",
+     "t1794334653330",
+     "t1794769101601"
     ],
     "careNote": "偶尔做"
    },
    {
     "id": "a2",
     "name": "十月天气多昀_winwin",
-    "type": "norm",
+    "type": "sub",
     "tasks": [
      "post",
      "like",
@@ -146,7 +209,7 @@
    },
    {
     "id": "a3",
-    "name": "账号3",
+    "name": "筱山昀",
     "type": "norm",
     "tasks": [
      "post",
@@ -165,7 +228,7 @@
    },
    {
     "id": "a4",
-    "name": "账号4",
+    "name": "山耶昀耶",
     "type": "norm",
     "tasks": [
      "post",
@@ -184,7 +247,7 @@
    },
    {
     "id": "a5",
-    "name": "账号5",
+    "name": "时见山山",
     "type": "norm",
     "tasks": [
      "post",
@@ -203,7 +266,7 @@
    },
    {
     "id": "a6",
-    "name": "账号6",
+    "name": "时见山川",
     "type": "care",
     "tasks": [
      "sign",
@@ -217,7 +280,7 @@
    },
    {
     "id": "a7",
-    "name": "账号7",
+    "name": "山与云与雨",
     "type": "care",
     "tasks": [
      "sign",
@@ -226,12 +289,13 @@
      "carePost",
      "panda",
      "morning",
-     "night"
+     "night",
+     "t1793897878361"
     ]
    },
    {
     "id": "a8",
-    "name": "账号8",
+    "name": "时见昀",
     "type": "lunbo",
     "tasks": [
      "repost",
@@ -242,7 +306,9 @@
      "carePost",
      "panda",
      "morning",
-     "night"
+     "night",
+     "post",
+     "t1793897878361"
     ]
    }
   ],
@@ -252,8 +318,431 @@
   "acctJump": true
  },
  "records": {
+  "2026-9-28": {
+   "a1::sign": 1,
+   "a1::like": 1,
+   "a1::night": 1,
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a4::sign": 1,
+   "a4::purify": 4,
+   "a5::purify": 4,
+   "a5::sign": 1,
+   "a6::sign": 1,
+   "a7::sign": 1,
+   "a8::sign": 1,
+   "a1::big": 21,
+   "a1::yanyi": 1,
+   "a2::like": 1,
+   "a2::build": 20,
+   "a4::build": 20,
+   "a1::post": 2,
+   "a1::point": 100,
+   "a2::point": 100,
+   "a2::night": 1,
+   "a4::post": 1,
+   "a4::point": 100,
+   "a5::post": 1
+  },
   "2026-9-29": {
-   "a1::like": 1
-  }
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::night": 1,
+   "a1::build": 20,
+   "a1::big": 8,
+   "a1::careSign": 1,
+   "a1::point": 100,
+   "a2::like": 1,
+   "a2::sign": 1,
+   "a2::post": 5,
+   "a2::purify": 4,
+   "a2::night": 1,
+   "a2::careSign": 1,
+   "a2::careTalk": 1,
+   "a3::like": 1,
+   "a3::purify": 4,
+   "a3::sign": 1,
+   "a3::post": 5,
+   "a3::careSign": 1,
+   "a4::sign": 1,
+   "a4::post": 5,
+   "a4::like": 1,
+   "a4::purify": 4,
+   "a4::night": 1,
+   "a4::careSign": 1,
+   "a5::post": 1,
+   "a5::sign": 1,
+   "a6::sign": 1,
+   "a7::sign": 1,
+   "a8::sign": 1,
+   "a2::build": 20,
+   "a1::yanyi": 1,
+   "a1::post": 5
+  },
+  "2026-9-30": {
+   "a1::like": 1,
+   "a2::like": 1,
+   "a1::build": 20,
+   "a1::sign": 1,
+   "a1::point": 100,
+   "a1::yanyi": 1,
+   "a1::big": 27,
+   "a2::post": 5,
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a2::build": 20,
+   "a3::sign": 1,
+   "a3::purify": 4,
+   "a3::like": 1,
+   "a3::point": 200,
+   "a3::post": 2,
+   "a3::careSign": 1,
+   "a3::panda": 1,
+   "a3::night": 1,
+   "a4::sign": 1,
+   "a4::like": 1,
+   "a4::post": 5,
+   "a4::purify": 4,
+   "a4::panda": 1,
+   "a4::night": 1,
+   "a4::careSign": 1,
+   "a5::sign": 1,
+   "a5::like": 1,
+   "a5::point": 100,
+   "a5::purify": 4,
+   "a5::post": 2,
+   "a6::sign": 1,
+   "a7::sign": 1,
+   "a8::sign": 1,
+   "a8::post": 2,
+   "a2::point": 100,
+   "a1::post": 4
+  },
+  "2026-10-1": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::big": 19,
+   "a1::panda": 1,
+   "a1::point": 100,
+   "a1::build": 20,
+   "a2::sign": 1,
+   "a3::sign": 1,
+   "a4::sign": 1,
+   "a2::like": 1,
+   "a5::sign": 1,
+   "a6::sign": 1,
+   "a7::sign": 1,
+   "a8::sign": 1,
+   "a1::post": 3
+  },
+  "2026-10-2": {
+   "a1::post": 6,
+   "a1::like": 1,
+   "a1::big": 14,
+   "a1::sign": 1,
+   "a1::night": 1,
+   "a1::build": 20,
+   "a1::yanyi": 1,
+   "a1::t1790796686620": 1,
+   "a1::panda": 1,
+   "a1::carePost": 1,
+   "a2::like": 1,
+   "a2::sign": 1,
+   "a2::post": 5,
+   "a2::point": 100,
+   "a2::purify": 4,
+   "a2::panda": 1,
+   "a2::careSign": 1,
+   "a3::point": 100,
+   "a3::sign": 1,
+   "a3::purify": 4,
+   "a3::post": 5,
+   "a2::build": 20,
+   "a1::point": 100,
+   "a4::like": 1,
+   "a4::purify": 4,
+   "a4::sign": 1,
+   "a4::post": 3,
+   "a5::purify": 4,
+   "a5::like": 1,
+   "a5::sign": 1,
+   "a6::sign": 1,
+   "a7::sign": 1,
+   "a8::sign": 1
+  },
+  "2026-10-3": {
+   "a1::like": 1,
+   "a1::t1790796686620": 1,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a2::like": 1,
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a3::post": 5,
+   "a3::purify": 4,
+   "a3::like": 1,
+   "a3::sign": 1,
+   "a3::point": 200,
+   "a7::sign": 1,
+   "a6::sign": 1,
+   "a5::like": 1,
+   "a5::sign": 1,
+   "a5::purify": 4,
+   "a5::point": 100,
+   "a4::like": 1,
+   "a4::purify": 4,
+   "a4::sign": 1,
+   "a8::sign": 1,
+   "a1::point": 100,
+   "a2::post": 5,
+   "a1::post": 5,
+   "a1::big": 8
+  },
+  "2026-10-20": {
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a2::post": 2
+  },
+  "2026-11-5": {
+   "a1::like": 1,
+   "a1::build": 20,
+   "a1::sign": 1,
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a3::purify": 4
+  },
+  "2026-11-6": {
+   "a1::like": 1,
+   "a1::post": 2,
+   "a1::build": 20,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1790796686620": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1793982734079": 1,
+   "a1::t1793982781171": 5,
+   "a1::t1793982856120": 3,
+   "a1::t1793897878361": 10,
+   "a2::sign": 1,
+   "a2::purify": 4,
+   "a2::post": 2,
+   "a3::post": 1,
+   "a3::purify": 4,
+   "a3::sign": 1
+  },
+  "2026-11-7": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1793982734079": 1,
+   "a1::t1793982856120": 4,
+   "a1::t1793982781171": 5,
+   "a1::t1793897878361": 10,
+   "a1::t1794030934924": 1,
+   "a1::t1790796686620": 1,
+   "a1::build": 20,
+   "a1::point": 100,
+   "a1::post": 3,
+   "a2::post": 2,
+   "a2::sign": 1,
+   "a2::purify": 4,
+   "a4::sign": 1,
+   "a4::purify": 4
+  },
+  "2026-11-8": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1790796686620": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1793982856120": 4,
+   "a1::build": 20,
+   "a1::t1793982734079": 1,
+   "a1::t1793897878361": 10,
+   "a1::point": 100,
+   "a1::t1793982781171": 5,
+   "a2::purify": 4,
+   "a2::sign": 1
+  },
+  "2026-11-9": {
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1793982734079": 1,
+   "a1::t1793982781171": 5,
+   "a1::t1790796686620": 1,
+   "a1::t1793982856120": 4,
+   "a1::t1794030934924": 1,
+   "a1::point": 100,
+   "a1::t1793897878361": 25,
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a2::like": 1,
+   "a1::like": 1,
+   "a1::build": 25,
+   "a1::post": 3,
+   "a1::t1794334653330": 1
+  },
+  "2026-11-10": {
+   "a1::like": 1,
+   "a1::build": 20,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1790796686620": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1793982734079": 1,
+   "a1::t1793982856120": 4,
+   "a1::t1794030934924": 1,
+   "a1::point": 100,
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a1::t1794334653330": 1
+  },
+  "2026-11-11": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1794334653330": 1,
+   "a1::t1793982734079": 1,
+   "a1::build": 25,
+   "a1::point": 100,
+   "a1::t1793982856120": 4,
+   "a2::purify": 4,
+   "a3::purify": 4,
+   "a3::sign": 1,
+   "a2::sign": 1,
+   "a4::sign": 1,
+   "a4::purify": 4,
+   "a5::sign": 1,
+   "a5::purify": 4,
+   "a1::t1790796686620": 1,
+   "a1::t1793897878361": 25,
+   "a1::t1793982781171": 5,
+   "a1::t1794030934924": 1,
+   "a1::post": 1
+  },
+  "2026-11-15": {
+   "a1::like": 1,
+   "a1::post": 5,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1794334653330": 1,
+   "a1::t1793982734079": 1,
+   "a1::t1790796686620": 1,
+   "a1::t1793982856120": 4,
+   "a1::build": 25,
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a1::point": 100,
+   "a1::t1793897878361": 20,
+   "a1::t1794030934924": 1,
+   "a4::purify": 4
+  },
+  "2026-11-16": {
+   "a1::yanyi": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1794334653330": 1,
+   "a1::build": 25,
+   "a1::t1793982856120": 4,
+   "a1::t1793982734079": 1,
+   "a1::point": 100,
+   "a1::t1793897878361": 25,
+   "a1::t1790796686620": 1,
+   "a1::t1794030934924": 1,
+   "a1::like": 1,
+   "a1::t1794769101601": 1,
+   "a1::sign": 1,
+   "a8::repost": 549,
+   "a8::sign": 1,
+   "a1::post": 1
+  },
+  "2026-11-17": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a3::purify": 4,
+   "a2::purify": 4,
+   "a2::like": 1,
+   "a3::sign": 1,
+   "a2::sign": 1,
+   "a4::purify": 4,
+   "a4::sign": 1,
+   "a5::purify": 4,
+   "a5::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1794334653330": 1,
+   "a1::t1794769101601": 1,
+   "a1::t1790796686620": 1,
+   "a1::build": 25,
+   "a1::point": 100,
+   "a1::t1793982856120": 4,
+   "a1::t1793982734079": 1,
+   "a1::t1794030934924": 1,
+   "a1::t1793897878361": 25,
+   "a1::post": 1,
+   "a8::repost": 500,
+   "a8::sign": 1,
+   "a1::t1793982781171": 4
+  },
+  "2026-11-18": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1793982709268": 1,
+   "a1::t1794334653330": 1,
+   "a1::t1790796686620": 1,
+   "a1::t1793982734079": 1,
+   "a1::build": 25,
+   "a1::t1794769101601": 1,
+   "a1::t1793982856120": 4,
+   "a8::repost": 1100,
+   "a2::purify": 4,
+   "a1::post": 1
+  },
+  "2026-11-19": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1790796686620": 1,
+   "a1::t1793982734079": 1,
+   "a1::t1793982856120": 4,
+   "a1::t1794334653330": 1,
+   "a8::repost": 848
+  },
+  "2026-11-27": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::t1790796686620": 1,
+   "a1::t1793982734079": 1,
+   "a2::purify": 4,
+   "a3::purify": 4,
+   "a4::purify": 4,
+   "a5::purify": 4,
+   "a8::repost": 1081,
+   "a1::build": 25
+  },
+  "2026-11-29": {
+   "a1::like": 1,
+   "a1::sign": 1,
+   "a1::yanyi": 1,
+   "a1::t1790796686620": 1,
+   "a1::t1793982734079": 1,
+   "a1::build": 20,
+   "a2::purify": 4,
+   "a2::sign": 1,
+   "a8::repost": 1518
+  },
+  "2026-11-30": {
+   "a1::build": 20,
+   "a1::sign": 1,
+   "a2::purify": 4,
+   "a4::purify": 4,
+   "a3::sign": 1,
+   "a8::repost": 1749
+  },
+  "2026-12-3": {}
  }
 }
